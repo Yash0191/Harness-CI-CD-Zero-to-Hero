@@ -1,0 +1,10 @@
+pipeline:
+  id: first_pipeline
+  name: first_pipeline
+  description: Simple pipeline that prints hello world.
+  tags:
+    ai_generated: ""
+  stages:
+    - steps:
+        - run:
+            script: echo "hello world"
